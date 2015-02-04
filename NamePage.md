@@ -1,8 +1,7 @@
 ### Parameters:
 
 
-- article - An article object that needs to be inserted into the system. 
-***Please check the [Available Object Definitions](#available-object-definitions) documentation part for more details on expected structure of objects referred by the current parameter!***
+- **article **
 
 
 
