@@ -1,7 +1,6 @@
 
 # GET : {apiKey}/articles 
 
-* * *
 
 ### *Description:* 
 Asynchronously retrieves article resources that match the specified criteria. 
