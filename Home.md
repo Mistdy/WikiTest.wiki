@@ -128,7 +128,7 @@ Asynchronously retrieves article resources that match the specified criteria.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Article subset is successfully retrieved from the system. 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ***Please check the [Available Embeds](#available-embeds) documentation part for more details on the available embeds!***
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <p> ***Please check the [Available Embeds](#available-embeds) documentation part for more details on the available embeds!*** </p>
 
 ```
  {
