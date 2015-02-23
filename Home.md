@@ -4,3 +4,5 @@
 -  Search Specifications:
   1. Query string can be specified using the SQL like query language which searches through available article rating resources by using the basic SQL syntax. 
   2. In contrast to the query string, phrase string should contain keyword or exact sentence. Only article ratings that contain phrase string in at least one of the search fields will be listed. Search fields are: rating creator and article name. 
+  - Requirements: Search is case-sensitive. 
+  - Search Types: 
