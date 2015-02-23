@@ -7,7 +7,7 @@
    - user has been assigned to the Super Administrator role or
    - user has been granted READ permissions on a user resources.
   
-   Search Types: Query string can be specified using the SQL like query language which searches through
+   - Search Types: Query string can be specified using the SQL like query language which searches through
    available user resources by using the basic SQL syntax. In contrast to the query string, phrase string
    should contain keyword or exact sentence. Only users that contain phrase string in at least one of the
    search fields will be listed. Search fields are: username and email.
